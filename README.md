@@ -40,20 +40,13 @@ $\qquad\color{#A8E6F0}\textsf{.........................TRPC}$
 <a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset5_gif_filter.gif" width="130" alt="Rebecca"></a>
 </p>
 
-<br clear="all">
-
-<a href="https://www.tumblr.com/bydollita/758705605336858624/cyberpunk-pngs-f2u?source=share" title="Circuit PNG by bydollita"><img align="left" src="ASSETS/lunaasset3.png" width="180" alt="Circuit"></a>
-
-<br><br><br>
-
-&emsp;&emsp;&emsp;&emsp;ıllı&nbsp; [SITE](https://archery-luna.com) &nbsp;ıllı&nbsp; [LNKDIN](https://www.linkedin.com/in/sebastian-luna-063438280/) &nbsp;ıllı&nbsp; [INSTA](#) &nbsp;ıllı
+&emsp;&emsp;&emsp;ıllı&nbsp; [SITE](https://archery-luna.com) &nbsp;ıllı&nbsp; [LNKDIN](https://www.linkedin.com/in/sebastian-luna-063438280/) &nbsp;ıllı&nbsp; [INSTA](#) &nbsp;ıllı
 
 <br clear="all">
 <br>
 
 <p align="center"><sub>
 art creds: <a href="https://www.tumblr.com/catsigma/695428812508479488/buy-catsig-a-coffee-ko-ficomcatsig">catsigma</a> ·
-<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share">niidsch</a> ·
-<a href="https://www.tumblr.com/bydollita/758705605336858624/cyberpunk-pngs-f2u?source=share">bydollita</a><br>
+<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share">niidsch</a><br>
 thank you to <a href="https://github.com/wemmbus">wemmbus</a> for the design ♡
 </sub></p>
