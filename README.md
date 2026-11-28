@@ -33,6 +33,8 @@ $\qquad\color{#A8E6F0}\textsf{.........................Tailwind}$<br>
 $\qquad\color{#A8E6F0}\textsf{..........TS / JS}$<br>
 $\qquad\color{#A8E6F0}\textsf{.........................TRPC}$
 
+<br clear="left">
+
 <p align="center">
 <a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset4_gif_filter.gif" width="130" alt="Rebecca"></a>
 &emsp;
