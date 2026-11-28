@@ -23,15 +23,15 @@ $\color{#8FB8DE}\textsf{UK . SOFTWARE DEV . ANY PRNS}$
 <a href="https://www.tumblr.com/catsigma/695428812508479488/buy-catsig-a-coffee-ko-ficomcatsig" title="Art by catsigma"><img align="right" src="ASSETS/lunaasset1_final.png" width="270" alt="Rebecca with a cat"></a>
 <a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img align="left" src="ASSETS/lunaasset6_gif_filter.gif" width="180" alt="Rebecca"></a>
 
-&emsp;&emsp;$\Large\color{#2E5A9E}\textsf{TECH STACK}$
+$\qquad\Large\color{#2E5A9E}\textsf{TECH STACK}$
 
-&emsp;&emsp;$\color{#A8E6F0}\textsf{.........................NextJS ＆ React}$<br>
-&emsp;&emsp;$\color{#A8E6F0}\textsf{..........Postgres}$<br>
-&emsp;&emsp;$\color{#A8E6F0}\textsf{.........................Mongodb}$<br>
-&emsp;&emsp;$\color{#A8E6F0}\textsf{..........Bun}$<br>
-&emsp;&emsp;$\color{#A8E6F0}\textsf{.........................Tailwind}$<br>
-&emsp;&emsp;$\color{#A8E6F0}\textsf{..........TS / JS}$<br>
-&emsp;&emsp;$\color{#A8E6F0}\textsf{.........................TRPC}$
+$\qquad\color{#A8E6F0}\textsf{.........................NextJS ＆ React}$<br>
+$\qquad\color{#A8E6F0}\textsf{..........Postgres}$<br>
+$\qquad\color{#A8E6F0}\textsf{.........................Mongodb}$<br>
+$\qquad\color{#A8E6F0}\textsf{..........Bun}$<br>
+$\qquad\color{#A8E6F0}\textsf{.........................Tailwind}$<br>
+$\qquad\color{#A8E6F0}\textsf{..........TS / JS}$<br>
+$\qquad\color{#A8E6F0}\textsf{.........................TRPC}$
 
 <p>
 &emsp;&emsp;&emsp;
