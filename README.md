@@ -33,14 +33,15 @@ $\qquad\color{#A8E6F0}\textsf{.........................Tailwind}$<br>
 $\qquad\color{#A8E6F0}\textsf{..........TS / JS}$<br>
 $\qquad\color{#A8E6F0}\textsf{.........................TRPC}$
 
-<p>
-&emsp;&emsp;&emsp;
+<p align="center">
 <a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset4_gif_filter.gif" width="130" alt="Rebecca"></a>
 &emsp;
 <a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset5_gif_filter.gif" width="130" alt="Rebecca"></a>
 </p>
 
-&emsp;&emsp;&emsp;ıllı&nbsp; [SITE](https://archery-luna.com) &nbsp;ıllı&nbsp; [LNKDIN](https://www.linkedin.com/in/sebastian-luna-063438280/) &nbsp;ıllı&nbsp; [INSTA](#) &nbsp;ıllı
+<p align="center">
+ıllı&nbsp; <a href="https://archery-luna.com">SITE</a> &nbsp;ıllı&nbsp; <a href="https://www.linkedin.com/in/sebastian-luna-063438280/">LNKDIN</a> &nbsp;ıllı&nbsp; <a href="#">INSTA</a> &nbsp;ıllı
+</p>
 
 <br clear="all">
 <br>
