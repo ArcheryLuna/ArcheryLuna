@@ -21,7 +21,7 @@ $\color{#8FB8DE}\textsf{UK . SOFTWARE DEV . ANY PRNS}$
 <br>
 
 <a href="https://www.tumblr.com/catsigma/695428812508479488/buy-catsig-a-coffee-ko-ficomcatsig" title="Art by catsigma"><img align="right" src="ASSETS/lunaasset1_final.png" width="270" alt="Rebecca with a cat"></a>
-<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img align="left" src="ASSETS/lunaasset6_gif_filter.gif" width="180" alt="Rebecca"></a>
+<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img align="left" src="ASSETS/lunaasset6_gif_filter.gif" width="230" alt="Rebecca"></a>
 
 $\qquad\Large\color{#2E5A9E}\textsf{TECH STACK}$
 
@@ -33,12 +33,10 @@ $\qquad\color{#A8E6F0}\textsf{.........................Tailwind}$<br>
 $\qquad\color{#A8E6F0}\textsf{..........TS / JS}$<br>
 $\qquad\color{#A8E6F0}\textsf{.........................TRPC}$
 
-<br clear="left">
-
 <p align="center">
-<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset4_gif_filter.gif" width="130" alt="Rebecca"></a>
+<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset4_gif_filter.gif" width="120" alt="Rebecca"></a>
 &emsp;
-<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset5_gif_filter.gif" width="130" alt="Rebecca"></a>
+<a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share" title="Art by niidsch"><img src="ASSETS/lunaasset5_gif_filter.gif" width="120" alt="Rebecca"></a>
 </p>
 
 <p align="center">
