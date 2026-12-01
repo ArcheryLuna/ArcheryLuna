@@ -49,5 +49,5 @@ $\qquad\color{#A8E6F0}\textsf{.........................TRPC}$
 <p align="center"><sub>
 art creds: <a href="https://www.tumblr.com/catsigma/695428812508479488/buy-catsig-a-coffee-ko-ficomcatsig">catsigma</a> ·
 <a href="https://www.tumblr.com/niidsch/696507236205379584/rebecca-cyberpunk-edgerunners-sign-me?source=share">niidsch</a><br>
-thank you to <a href="https://github.com/wemmbus">wemmbus</a> for the design ♡
+thank you to <a href="https://github.com/windbornebard">windbornebard</a> for the design ♡
 </sub></p>
